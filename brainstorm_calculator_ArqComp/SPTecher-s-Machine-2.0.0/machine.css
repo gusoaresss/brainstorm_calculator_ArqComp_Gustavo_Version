@@ -1,0 +1,125 @@
+*{
+    box-sizing: border-box;
+    background-color: #D3D3D3 ;
+    color: black;
+    }
+
+body{
+margin: 0;
+padding: 0;
+  
+}
+
+.titulo{
+font-family: monospace;
+font-size: 60px;
+color: black;
+font-weight: 900;
+justify-items: center;
+
+
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #909090;
+    padding: 0 10px;
+    color: black;
+    border-bottom: 5px solid rgb(0,0,0);
+    left: 0; 
+    width: 100%;
+    font-size: 50px;
+  
+}
+
+
+
+ 
+
+.corpo {
+  position: relative;
+  text-align: center;
+  font-size: 50px;
+}
+
+.corpo::before {
+  content: "1001010101010 1001001010";
+
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-size: 180px;
+  color: rgba(3, 48, 102, 0.06);
+  letter-spacing: 0.2em;
+  white-space: nowrap;
+  z-index: 0;
+}
+
+
+.boxes{
+    display: flex;             
+    justify-content: center;   
+    gap: 50px;     
+
+    }
+
+.boxes > div {
+    background-color: #909090;
+    border: 5px solid black;
+    padding: 45px;
+    width: 600px;   
+    text-align: center;
+    }
+
+body{
+     margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #909090;
+    }
+
+input{
+    color: white;
+    width: 100%;
+    right: 40%;
+    padding: 35px;
+    font-size: 50px;
+    }
+
+
+
+.buttonDecimal{
+    width: 100%;
+    right: 40%;
+    padding: 35px;
+    font-size: 50px;
+    
+}
+
+.buttonBinario{
+    width: 100%;
+    right: 40%;
+    padding: 35px;
+    font-size: 50px;
+    
+}
+
+.buttonHexa{
+    width: 100%;
+    right: 40%;
+    padding: 35px;
+    font-size: 50px;
+    
+}
+
+.buttonOctal{
+    width: 100%;
+    right: 40%;
+    padding: 35px;
+    font-size: 50px;
+    
+}

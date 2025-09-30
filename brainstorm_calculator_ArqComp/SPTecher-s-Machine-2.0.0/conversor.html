@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="machine.css">
+  <link rel="shortcut icon" href="./SPTecher-s-Machine-2.0.0/img/binario.png" type="image/x-icon">
+   <title>Machine Conversor</title>
+</head>
+
+<body>
+ 
+    <div class="header">
+      <h1>&lt;SPTech Machine&gt;</h1>
+      <div class="relogio" id="relogio"></div>
+    </div>
+
+
+
+
+ <div class="corpo">
+         <h1><superbold>Conversor de numéricos</superbold></h1>
+        <div class="boxes">
+            <div class="box1">
+                <h1> Decimal </h1>
+                
+                <b><h3>Digite um número Decimal:</h3></b>
+                <input id="demo1" type="text" placeholder="Ex: 42">
+                <br><br>
+                
+                <button onclick="decimal()" class="buttonDecimal">Converter</button>
+                
+                <h3>Resultados:</h3>
+                <p>Octal: <div id="demo2"></div></p>
+                <p>Hexadecimal: <div id="demo3"></div></p>
+                <p>Binário: <div id="demo4"></div></p>
+            </div>
+
+             <div class="box2">
+                <h1> Binario </h1>
+                
+                <b><h3> Digite um Numero Binario:</h3></b>
+                <input id="bin1" type="text" placeholder="Ex: 101010">
+                <br><br>
+                
+                <button onclick="binario()" class="buttonBinario">Converter</button>
+                
+                <h3>Resultados:</h3>
+                <p>Octal: <div id="bin2"></div></p>
+                <p>Hexadecimal: <div id="bin3"></div></p>
+                <p>Decimal: <div id="bin4"></div></p>
+            </div>
+
+             <div class="box3">
+                <h1> Octal </h1>
+                
+                <b><h3>Digite um número <br> Octal:</h3></b>
+                <input id="oct1" type="text" placeholder="Ex: 52">
+                <br><br>
+                
+                <button onclick="octal()" class="buttonOctal">Converter</button>
+                
+                <h3>Resultados:</h3>
+                <p>Decimal: <div id="oct2"></div></p>
+                <p>Hexadecimal: <div id="oct3"></div></p>
+                <p>Binário: <div id="oct4"></div></p>
+            </div>
+
+             <div class="box4">
+                <h1> Hexa </h1>
+                
+                <b><h3>Digite um número Hexadecimal: </h3></b>
+                <input id="hex1" type="text" placeholder="Ex: 2a">
+                <br><br>
+                
+                <button onclick="hexadecimal()" class="buttonHexa">Converter</button>
+                
+                <h3>Resultados:</h3>
+                <p>Octal: <div id="hex2"></div></p>
+                <p>Decimal: <div id="hex3"></div></p>
+                <p>Binário: <div id="hex4"></div></p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
+<script>
+
+  var agora
+  var horas
+  var minutos
+  var segundos;
+  var relogio = document.getElementById("relogio");
+
+  function atualizar() {
+    agora = new Date();
+    horas = agora.getHours().toString(2).padStart(5, "0");
+    minutos = agora.getMinutes().toString(2).padStart(6, "0");
+    segundos = agora.getSeconds().toString(2).padStart(6, "0");
+
+    relogio.innerHTML = `<p style="color: white; font-size: 60px;" > Relogio Binário: ${horas} : ${minutos} : ${segundos}</p> `;
+  }
+
+  setInterval(atualizar, 1000);
+  atualizar();
+
+
+
+ function decimal() {
+            var decimal = parseInt(demo1.value, 10);
+
+            demo2.innerHTML = decimal.toString(8);
+            demo3.innerHTML = decimal.toString(16);
+            demo4.innerHTML = decimal.toString(2);
+            }
+        
+         function binario() {
+            var bin = parseInt(bin1.value, 2);
+
+            bin2.innerHTML = bin.toString(8);
+            bin3.innerHTML = bin.toString(16);
+            bin4.innerHTML = bin.toString(10);
+            }
+
+         function octal() {
+            var oct = parseInt(oct1.value, 8);
+
+            oct2.innerHTML = oct.toString(10);
+            oct3.innerHTML = oct.toString(16);
+            oct4.innerHTML = oct.toString(2);
+            }
+
+         function hexadecimal() {
+            var hex = parseInt(hex1.value, 16);
+
+            hex2.innerHTML = hex.toString(8);
+            hex3.innerHTML = hex.toString(10);
+            hex4.innerHTML = hex.toString(2);
+            }
+
+
+
+
+
+
+
+
+</script>
